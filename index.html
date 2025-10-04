@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <title>ARIA and Web Accessibility</title>
+  </head>
+  <body>
+    <h1>Building an Accessible Web Page with ARIA</h1>
+
+    <h2>Understanding ARIA</h2>
+
+    <p>
+      Accessible Rich Internet Applications (ARIA) provides a way to make web
+      content and applications more accessible to people with disabilities. It
+      helps assistive technologies, such as screen readers, interpret and
+      interact with dynamic content properly.
+    </p>
+
+    <p>
+      <!-- aria-label gives screen readers a name for this input -->
+      <input type="text" aria-label="First Name" placeholder="First Name">
+    </p>
+
+    <p>
+      <!-- visible label helps assistive technology identify the input -->
+      <label for="lastName">Last Name:</label>
+      <input type="text" id="lastName" name="lastName">
+    </p>
+
+    <p>
+      <!-- aria-label tells screen readers what the button does -->
+      <button aria-label="Submit Form">Submit</button>
+    </p>
+
+    <p>
+      <!-- role="button" tells assistive technology to treat this link as a button -->
+      <a href="https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Reference/Roles/button_role" role="button">
+        Learn More About ARIA Button Role
+      </a>
+    </p>
+  </body>
+</html>
